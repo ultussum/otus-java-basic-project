@@ -1,0 +1,2 @@
+select last_active, current_state from users
+    where username = ?

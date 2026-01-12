@@ -1,0 +1,6 @@
+select u.username, mr.content, mr.time_send
+    from message_rooms mr
+    join users u on mr.user_id = u.id
+    where mr.room_id = (select id from rooms where name_room = ?)
+    and mr.time_send >= current_date - interval '3 days'
+    order by mr.time_send asc;

@@ -1,0 +1,1 @@
+select name_room from rooms

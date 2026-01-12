@@ -1,0 +1,3 @@
+update rooms
+    set last_entry= ?
+    where name_room = ?

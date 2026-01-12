@@ -1,0 +1,2 @@
+select name_room from rooms
+    where name_room = ? and (password is null or password = ?)
