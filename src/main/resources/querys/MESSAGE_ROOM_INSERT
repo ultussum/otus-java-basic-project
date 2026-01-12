@@ -1,0 +1,3 @@
+insert into message_rooms (user_id, room_id, content, time_send)
+    values ((select id from users where username = ?),
+    (select id from rooms where name_room = ?), ?,?)

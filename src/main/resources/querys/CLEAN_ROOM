@@ -1,0 +1,2 @@
+delete from rooms
+    where last_entry < now() - interval '7 days'

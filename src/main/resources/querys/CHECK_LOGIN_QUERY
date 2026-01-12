@@ -1,0 +1,2 @@
+select login from users
+    where login = ?

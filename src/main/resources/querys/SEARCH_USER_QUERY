@@ -1,0 +1,4 @@
+select users.username, roles.name_role from users
+    join users_to_roles ur on users.id = ur.user_id
+    join roles on roles.id = ur.role_id
+    where users.login = ? and users.password = ?
